@@ -1,11 +1,11 @@
 # Latest Autobuilds
 
-[linux64-nonfree](https://github.com/MartinEesmaa/FFmpeg-Builds/releases/download/autobuild-2024-11-24-13-06/ffmpeg_vvceasy-git-2024-11-20-376e2fc716-linux64-nonfree.tar.xz)
+[linux64-nonfree](https://github.com/MartinEesmaa/FFmpeg-Builds/releases/download/autobuild-2024-11-25-13-12/ffmpeg_vvceasy-git-2024-11-25-862f168991-linux64-nonfree.tar.xz)
 
-[linuxarm64-nonfree](https://github.com/MartinEesmaa/FFmpeg-Builds/releases/download/autobuild-2024-11-24-13-06/ffmpeg_vvceasy-git-2024-11-20-376e2fc716-linuxarm64-nonfree.tar.xz)
+[linuxarm64-nonfree](https://github.com/MartinEesmaa/FFmpeg-Builds/releases/download/autobuild-2024-11-25-13-12/ffmpeg_vvceasy-git-2024-11-25-862f168991-linuxarm64-nonfree.tar.xz)
 
-[win32-nonfree](https://github.com/MartinEesmaa/FFmpeg-Builds/releases/download/autobuild-2024-11-24-13-06/ffmpeg_vvceasy-git-2024-11-20-376e2fc716-win32-nonfree.zip)
+[win32-nonfree](https://github.com/MartinEesmaa/FFmpeg-Builds/releases/download/autobuild-2024-11-25-13-12/ffmpeg_vvceasy-git-2024-11-25-862f168991-win32-nonfree.zip)
 
-[win64-nonfree](https://github.com/MartinEesmaa/FFmpeg-Builds/releases/download/autobuild-2024-11-24-13-06/ffmpeg_vvceasy-git-2024-11-20-376e2fc716-win64-nonfree.zip)
+[win64-nonfree](https://github.com/MartinEesmaa/FFmpeg-Builds/releases/download/autobuild-2024-11-25-13-12/ffmpeg_vvceasy-git-2024-11-25-862f168991-win64-nonfree.zip)
 
-[winarm64-nonfree](https://github.com/MartinEesmaa/FFmpeg-Builds/releases/download/autobuild-2024-11-24-13-06/ffmpeg_vvceasy-git-2024-11-20-376e2fc716-winarm64-nonfree.zip)
+[winarm64-nonfree](https://github.com/MartinEesmaa/FFmpeg-Builds/releases/download/autobuild-2024-11-25-13-12/ffmpeg_vvceasy-git-2024-11-25-862f168991-winarm64-nonfree.zip)
