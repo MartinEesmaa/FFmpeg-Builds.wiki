@@ -1,11 +1,21 @@
 # Latest Autobuilds
 
-[linux64-nonfree](https://github.com/MartinEesmaa/FFmpeg-Builds/releases/download/autobuild-2025-11-16-13-21/ffmpeg_vvceasy-git-2025-11-15-6b9d28bc78-linux64-nonfree.tar.xz)
+[linux64-nonfree-shared](https://github.com/MartinEesmaa/FFmpeg-Builds/releases/download/autobuild-2025-11-17-00-07/ffmpeg_vvceasy-git-2025-11-17-e6e8bf3608-linux64-nonfree-shared.tar.xz)
 
-[linuxarm64-nonfree](https://github.com/MartinEesmaa/FFmpeg-Builds/releases/download/autobuild-2025-11-16-13-21/ffmpeg_vvceasy-git-2025-11-15-6b9d28bc78-linuxarm64-nonfree.tar.xz)
+[linux64-nonfree](https://github.com/MartinEesmaa/FFmpeg-Builds/releases/download/autobuild-2025-11-17-00-07/ffmpeg_vvceasy-git-2025-11-17-e6e8bf3608-linux64-nonfree.tar.xz)
 
-[win32-nonfree](https://github.com/MartinEesmaa/FFmpeg-Builds/releases/download/autobuild-2025-11-16-13-21/ffmpeg_vvceasy-git-2025-11-15-6b9d28bc78-win32-nonfree.zip)
+[linuxarm64-nonfree-shared](https://github.com/MartinEesmaa/FFmpeg-Builds/releases/download/autobuild-2025-11-17-00-07/ffmpeg_vvceasy-git-2025-11-17-e6e8bf3608-linuxarm64-nonfree-shared.tar.xz)
 
-[win64-nonfree](https://github.com/MartinEesmaa/FFmpeg-Builds/releases/download/autobuild-2025-11-16-13-21/ffmpeg_vvceasy-git-2025-11-15-6b9d28bc78-win64-nonfree.zip)
+[linuxarm64-nonfree](https://github.com/MartinEesmaa/FFmpeg-Builds/releases/download/autobuild-2025-11-17-00-07/ffmpeg_vvceasy-git-2025-11-17-e6e8bf3608-linuxarm64-nonfree.tar.xz)
 
-[winarm64-nonfree](https://github.com/MartinEesmaa/FFmpeg-Builds/releases/download/autobuild-2025-11-16-13-21/ffmpeg_vvceasy-git-2025-11-15-6b9d28bc78-winarm64-nonfree.zip)
+[win32-nonfree-shared](https://github.com/MartinEesmaa/FFmpeg-Builds/releases/download/autobuild-2025-11-17-00-07/ffmpeg_vvceasy-git-2025-11-17-e6e8bf3608-win32-nonfree-shared.zip)
+
+[win32-nonfree](https://github.com/MartinEesmaa/FFmpeg-Builds/releases/download/autobuild-2025-11-17-00-07/ffmpeg_vvceasy-git-2025-11-17-e6e8bf3608-win32-nonfree.zip)
+
+[win64-nonfree-shared](https://github.com/MartinEesmaa/FFmpeg-Builds/releases/download/autobuild-2025-11-17-00-07/ffmpeg_vvceasy-git-2025-11-17-e6e8bf3608-win64-nonfree-shared.zip)
+
+[win64-nonfree](https://github.com/MartinEesmaa/FFmpeg-Builds/releases/download/autobuild-2025-11-17-00-07/ffmpeg_vvceasy-git-2025-11-17-e6e8bf3608-win64-nonfree.zip)
+
+[winarm64-nonfree-shared](https://github.com/MartinEesmaa/FFmpeg-Builds/releases/download/autobuild-2025-11-17-00-07/ffmpeg_vvceasy-git-2025-11-17-e6e8bf3608-winarm64-nonfree-shared.zip)
+
+[winarm64-nonfree](https://github.com/MartinEesmaa/FFmpeg-Builds/releases/download/autobuild-2025-11-17-00-07/ffmpeg_vvceasy-git-2025-11-17-e6e8bf3608-winarm64-nonfree.zip)
